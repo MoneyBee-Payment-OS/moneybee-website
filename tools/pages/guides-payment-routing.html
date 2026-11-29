@@ -1,0 +1,33 @@
+/guides/payment-routing/
+How payment routing works: a plain guide | MoneyBee
+Payment routing explained: how a payment is sent to one provider or another, the common routing rules, what a fallback does, and when you need it.
+<section class="page-hero"><div class="wrap"><div class="crumbs"><a href="/">Home</a> / <a href="/guides/">Guides</a></div><h1 class="reveal">How payment routing works</h1><p class="lede">Routing is the decision about which provider handles a payment. With one provider there is nothing to decide. With two or more, it is worth understanding.</p></div></section>
+<div class="wrap legal guide">
+<p class="meta">A MoneyBee guide. Last updated 29 November 2026</p>
+<h2>The short answer</h2>
+<p>Payment routing is choosing which payment provider a payment is sent to. If your business has one provider, every payment takes the same route and there is no routing to speak of. Once you have two or more, something has to decide where each payment goes. That decision, and the rules behind it, is routing.</p>
+<p>Routing does not change what the customer sees. They press pay once. The choice happens behind the checkout, before the payment reaches a provider.</p>
+<h2>Where the decision is made</h2>
+<p>Routing needs a layer that is connected to more than one provider. That can be software your own team builds or a <a href="/guides/payment-orchestration/">payment orchestration</a> layer. Your checkout sends the payment to that layer, the layer applies your rules, and the payment goes to the provider the rules pick.</p>
+<p>Each provider on the list has to be ready before any rule can use it: you need your own account with it, it has to be connected, and the route should be tested.</p>
+<h2>Common routing rules</h2>
+<table><tr><th>Rule</th><th>What it does</th><th>Why a business uses it</th></tr><tr><td>By country or currency</td><td>Sends a payment to the provider that handles that market locally</td><td>Local processing tends to be approved more often and can cost less</td></tr><tr><td>By card type or method</td><td>Sends each card scheme or payment method to a chosen provider</td><td>Providers differ in which methods they support and how well</td></tr><tr><td>By cost</td><td>Sends a payment to the provider that charges least for that kind of payment</td><td>Small differences add up at high volume</td></tr><tr><td>By approval rate</td><td>Sends a payment to the provider that has been approving similar payments most often</td><td>More approved payments means fewer lost sales</td></tr><tr><td>By share</td><td>Splits volume between providers in set proportions</td><td>Keeps a second provider active, or meets a volume commitment</td></tr></table>
+<p>Rules are usually combined and applied in order.</p>
+<h2>Fallback and retries</h2>
+<p>A fallback is a second route used when the first one fails. There are two different kinds of failure, and they should be handled differently.</p>
+<ul><li><b>The provider is unavailable.</b> It is down, or does not answer in time. Sending the payment to another provider is reasonable, because the first one never gave an answer.</li><li><b>The payment is declined.</b> The provider answered, and the answer was no. Some declines are worth one retry elsewhere, for example a general refusal with no clear reason. Others are not: a card reported stolen or an account without enough money will be refused by any route.</li></ul>
+<p>Retries need care. Card schemes set limits on how often a declined payment may be tried again, and a payment retried carelessly can end up charged twice. Ask how a routing layer prevents duplicates before you rely on it.</p>
+<h2>Fixed rules and automatic routing</h2>
+<p>Fixed rules are the ones you write yourself, like the examples above. They are easy to check. Automatic routing, often sold as smart or dynamic routing, uses recent results to adjust the choice by itself, for example by moving volume away from a provider whose approvals have dropped.</p>
+<p>Automatic routing needs enough volume to learn from. At low volume, fixed rules are usually enough. Either way, you should be able to see why a payment took the route it did.</p>
+<h2>What routing cannot do</h2>
+<ul><li>It cannot approve a payment the card issuer does not want to approve. The issuer has the final say.</li><li>It cannot help if you have only one provider. There is nothing to choose between.</li><li>It does not remove work. Each provider still means a contract, an account, testing, and one more set of payouts to <a href="/guides/payment-reconciliation/">reconcile</a>.</li><li>It can make things worse if the rules are wrong. A rule that chases the lowest cost can send payments to a provider that approves fewer of them.</li></ul>
+<h2>Do you need it?</h2>
+<p>Probably not yet if you sell in one country, in one currency, through one provider that works. A small business taking payments by <a href="/lite/payment-links/">payment link</a> or QR code does not need to think about routing at all.</p>
+<p>It starts to matter when you already have two or more providers, sell in several markets, or lose real money when a provider has an outage. If you are weighing a single gateway against a layer that routes, our guide to <a href="/guides/payment-gateway-vs-payment-orchestration/">payment gateway or payment orchestration</a> covers that choice.</p>
+<h2>Questions to ask about routing</h2>
+<ul><li>Can I write and change the rules myself, and see them in plain form?</li><li>For any payment, can I see which route it took and why?</li><li>Which declines are retried, how many times, and how are duplicate charges prevented?</li><li>If the routing layer itself is unavailable, can I still take payments?</li></ul>
+<h2>Where MoneyBee fits</h2>
+<p>MoneyBee is a Payment OS launching in the UAE. It connects a business to more than one payment provider through one integration. Regulated services are provided by licensed partner institutions. Which providers and features are live depends on your market and setup, so ask us what is available today.</p>
+<p><a href="/#talk">Talk to the MoneyBee team</a> or go back to <a href="/guides/">all guides</a>.</p>
+</div>
