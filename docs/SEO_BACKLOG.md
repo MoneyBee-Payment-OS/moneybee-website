@@ -6,7 +6,7 @@ Pages are written one per day, in this order, each as its own pull request for P
 
 - [x] 1. Payment gateway vs payment orchestration. Search: "payment gateway vs payment orchestration". Path: /guides/payment-gateway-vs-payment-orchestration/ (24 Nov 2026)
 - [x] 2. How payment routing works. Search: "payment routing", "smart payment routing". Path: /guides/payment-routing/ (29 Nov 2026)
-- [ ] 3. What is a chargeback, and how a business responds. Search: "what is a chargeback", "chargeback UAE". Path: /guides/chargebacks/
+- [x] 3. What is a chargeback, and how a business responds. Search: "what is a chargeback", "chargeback UAE". Path: /guides/chargebacks/ (30 Nov 2026)
 - [ ] 4. How payment settlement works. Search: "payment settlement explained", "when do card payments settle". Path: /guides/payment-settlement/ (general explanation only, no MoneyBee settlement times)
 - [ ] 5. How to choose a payment provider in the UAE. Search: "how to choose payment gateway UAE". Path: /guides/choosing-a-payment-provider-uae/ (a checklist of questions, no provider names)
 - [ ] 6. Payment methods used in the UAE. Search: "payment methods UAE", "how do people pay online in UAE". Path: /guides/payment-methods-uae/ (needs fresh sources; methods described as market facts, not as available on MoneyBee)
