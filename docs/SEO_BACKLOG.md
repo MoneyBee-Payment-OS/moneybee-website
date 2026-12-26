@@ -10,7 +10,7 @@ Pages are written one per day, in this order, each as its own pull request for P
 - [x] 4. How payment settlement works. Search: "payment settlement explained", "when do card payments settle". Path: /guides/payment-settlement/ (general explanation only, no MoneyBee settlement times) (2 Dec 2026)
 - [x] 5. How to choose a payment provider in the UAE. Search: "how to choose payment gateway UAE". Path: /guides/choosing-a-payment-provider-uae/ (a checklist of questions, no provider names) (16 Dec 2026)
 - [x] 6. Payment methods used in the UAE. Search: "payment methods UAE", "how do people pay online in UAE". Path: /guides/payment-methods-uae/ (needs fresh sources; methods described as market facts, not as available on MoneyBee) (19 Dec 2026)
-- [ ] 7. Acquirer, gateway, processor, PSP: who does what. Search: "acquirer vs payment gateway", "what is a PSP". Path: /guides/acquirer-gateway-processor/
+- [x] 7. Acquirer, gateway, processor, PSP: who does what. Search: "acquirer vs payment gateway", "what is a PSP". Path: /guides/acquirer-gateway-processor/ (26 Dec 2026)
 - [ ] 8. Authorisation, capture and refund explained. Search: "authorisation vs capture payment". Path: /guides/authorisation-capture-refund/
 - [ ] 9. Why card payments get declined. Search: "why are card payments declined", "payment decline reasons". Path: /guides/card-declines/
 - [ ] 10. What is 3D Secure. Search: "what is 3D Secure", "3DS UAE". Path: /guides/3d-secure/
