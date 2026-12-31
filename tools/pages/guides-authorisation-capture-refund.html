@@ -1,0 +1,35 @@
+/guides/authorisation-capture-refund/
+Authorisation, capture and refund explained | MoneyBee
+What authorisation, capture, void and refund mean in a card payment, how they differ, and which one to use when an order changes or is cancelled.
+<section class="page-hero"><div class="wrap"><div class="crumbs"><a href="/">Home</a> / <a href="/guides/">Guides</a></div><h1 class="reveal">Authorisation, capture and refund explained</h1><p class="lede">A card payment is not one step but several. Knowing which step a payment has reached tells you whether to cancel it, change it or refund it, and what your customer will see.</p></div></section>
+<div class="wrap legal guide">
+<p class="meta">A MoneyBee guide. Last updated 31 December 2026</p>
+<h2>The short answer</h2>
+<p><b>Authorisation</b> asks the customer's bank to approve a payment and reserve the money. <b>Capture</b> tells the bank you are taking that money. A <b>void</b> (also called a reversal) cancels an authorisation before the payment is settled, so it never becomes a charge. A <b>refund</b> sends money back after the payment has been captured and settled.</p>
+<p>Many checkouts authorise and capture in one go, so the steps only show when an order changes or is cancelled.</p>
+<h2>Authorisation: asking the bank</h2>
+<p>When a customer pays by card, your payment provider sends an authorisation request through the card scheme to the customer's bank, the issuer. The issuer checks the card, the available balance or credit and its own fraud rules, then answers approved or declined.</p>
+<p>If it approves, it places a hold on that amount. The money is still in the customer's account, but they cannot spend it. Nothing has moved to you yet. Our guide to <a href="/guides/acquirer-gateway-processor/">acquirers, gateways and processors</a> explains who passes these messages along.</p>
+<p>A hold does not last for ever. If the business neither captures nor releases it, the issuer releases it on its own after a period. That period is set by the issuer and the card scheme rules and varies with the card and the type of business, so check with your provider rather than assuming a number.</p>
+<h2>Capture: taking the money</h2>
+<p>Capture turns the hold into a real charge. Only captured payments go on to be cleared and settled, which is how the money finally reaches your account. Our guide to <a href="/guides/payment-settlement/">payment settlement</a> covers that part.</p>
+<p>There are two common set-ups:</p>
+<ul><li><b>Authorise and capture together.</b> Usual for online shops, payment links and most small businesses. The customer pays and the payment is captured straight away.</li><li><b>Authorise now, capture later.</b> Used when the final amount or the delivery is not certain at the time of payment, for example a hotel stay, a car hire, a made-to-order item or an order that may be partly out of stock. Depending on the provider and card rules, the business may be able to capture less than it authorised, and the rest of the hold is released.</li></ul>
+<p>Capturing later adds a step someone has to remember. A hold left too long can lapse, and capturing after that may fail.</p>
+<h2>Void: cancelling before it settles</h2>
+<p>If an order is cancelled before the payment has been captured and settled, the cleanest option is usually to void it. The authorisation is reversed, the hold is released and, in most cases, the payment never appears on the customer's statement as a charge. The customer may still see the pending amount for a while, until their bank processes the release.</p>
+<p>The window for a void is short, so act quickly when an order is cancelled the same day.</p>
+<h2>Refund: sending money back</h2>
+<p>Once a payment has been captured and settled, it can no longer be voided. To return money you issue a refund, which sends the amount back to the card that was used. A refund is a new transaction in the opposite direction, not the original one deleted.</p>
+<p>A few things are worth knowing:</p>
+<ul><li>You can usually refund the full amount or part of it, for example when one item from an order is returned.</li><li>The customer may wait several days to see the money back, because their bank processes the refund on its own schedule. Tell them up front.</li><li>Whether any fees from the original payment are returned to you depends on your provider's terms. Ask before you assume.</li><li>A refund is not a chargeback. A chargeback is started by the customer's bank, not by you. Refunding promptly when a customer has a fair complaint is one of the best ways to avoid one. See our guide to <a href="/guides/chargebacks/">chargebacks</a>.</li></ul>
+<h2>Which one to use</h2>
+<ul><li><b>Order cancelled, payment not yet settled:</b> void, if your provider still allows it.</li><li><b>Final amount lower than the hold:</b> capture the lower amount, if your provider supports it, or capture in full and refund the difference.</li><li><b>Goods returned or service not delivered after payment:</b> refund, in full or in part.</li></ul>
+<h2>Questions to ask your provider</h2>
+<ul><li>Do you authorise and capture together, or can I capture later? How long does an uncaptured authorisation stay valid?</li><li>Can I capture less than I authorised?</li><li>Until when can I void a payment instead of refunding it?</li><li>Can I issue partial refunds, and are any fees returned when I refund?</li></ul>
+<h2>When you do not need to care</h2>
+<p>If you sell at a fixed price, deliver straight away and rarely cancel orders, authorise and capture together and refund the odd return. The steps matter when amounts change after payment or you take orders in advance.</p>
+<h2>Where MoneyBee fits</h2>
+<p>MoneyBee is a Payment OS launching in the UAE. It connects a business to more than one payment provider through one integration. Regulated services are provided by licensed partner institutions. Which providers and features are live depends on your market and setup, so ask us what is available today.</p>
+<p><a href="/#talk">Talk to the MoneyBee team</a> or go back to <a href="/guides/">all guides</a>.</p>
+</div>
