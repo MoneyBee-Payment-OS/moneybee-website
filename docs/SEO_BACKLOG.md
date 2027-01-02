@@ -13,7 +13,7 @@ Pages are written one per day, in this order, each as its own pull request for P
 - [x] 7. Acquirer, gateway, processor, PSP: who does what. Search: "acquirer vs payment gateway", "what is a PSP". Path: /guides/acquirer-gateway-processor/ (26 Dec 2026)
 - [x] 8. Authorisation, capture and refund explained. Search: "authorisation vs capture payment". Path: /guides/authorisation-capture-refund/ (31 Dec 2026)
 - [x] 9. Why card payments get declined. Search: "why are card payments declined", "payment decline reasons". Path: /guides/card-declines/ (1 Jan 2027)
-- [ ] 10. What is 3D Secure. Search: "what is 3D Secure", "3DS UAE". Path: /guides/3d-secure/
+- [x] 10. What is 3D Secure. Search: "what is 3D Secure", "3DS UAE". Path: /guides/3d-secure/ (2 Jan 2027)
 - [ ] 11. What is a merchant account. Search: "merchant account UAE", "do I need a merchant account". Path: /guides/merchant-account/
 - [ ] 12. Using more than one payment provider. Search: "multiple payment gateways", "backup payment provider". Path: /guides/multiple-payment-providers/
 - [ ] 13. What is a hosted checkout page. Search: "hosted payment page", "hosted checkout vs API". Path: /guides/hosted-checkout/
